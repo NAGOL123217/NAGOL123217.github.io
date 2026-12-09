@@ -1,0 +1,40 @@
+
+:root { color-scheme: dark; --bg:#05070b; --panel:#0a0f16; --ink:#ece5d5;
+        --muted:#98a0a8; --amber:#f2b86b; --line:#1c2630; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--ink);
+       font:16px/1.75 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+       background-image: radial-gradient(900px 500px at 50% -10%, rgba(242,184,107,.10), transparent 70%);
+       background-repeat: no-repeat; }
+a { color: var(--amber); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+header { border-bottom: 1px solid var(--line); background: rgba(5,7,11,.86);
+         position: sticky; top: 0; backdrop-filter: blur(10px); z-index: 5; }
+.nav { display:flex; align-items:center; gap:14px; padding:14px 0; }
+.brand { display:flex; align-items:center; gap:11px; color:var(--ink); font-weight:700;
+         letter-spacing:.14em; font-size:13px; text-transform:uppercase; }
+.brand img { width:34px; height:34px; border-radius:9px; }
+.nav nav { margin-left:auto; display:flex; gap:18px; font-size:13.5px; }
+.nav nav a { color:var(--muted); }
+.nav nav a:hover, .nav nav a.active { color:var(--ink); text-decoration:none; }
+main { padding: 58px 0 40px; }
+h1 { font-family: ui-serif, Georgia, "Times New Roman", serif; font-weight:600;
+     font-size: 40px; line-height:1.15; margin:0 0 10px; letter-spacing:-.01em; }
+.lede { color:var(--muted); margin:0 0 34px; font-size:15.5px; }
+h2 { font-family: ui-serif, Georgia, serif; font-weight:600; font-size:23px;
+     margin:38px 0 8px; color:var(--ink); }
+h3 { font-size:16.5px; margin:26px 0 6px; color:var(--amber); font-weight:650; }
+p { margin: 0 0 14px; color:#d7d2c6; }
+ul { margin: 0 0 16px; padding-left: 22px; color:#d7d2c6; }
+li { margin: 0 0 7px; }
+hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+footer { border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted);
+         font-size:12.5px; }
+footer .row { display:flex; gap:18px; flex-wrap:wrap; align-items:center; }
+footer a { color:var(--muted); }
+footer a:hover { color:var(--ink); }
+.tag { display:inline-block; padding:4px 10px; border:1px solid var(--line); border-radius:999px;
+       font-size:11px; letter-spacing:.08em; color:var(--muted); text-transform:uppercase; }
+@media (max-width:560px){ h1{font-size:31px;} .nav nav{gap:12px;font-size:12.5px;} main{padding-top:40px;} }
